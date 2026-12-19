@@ -1,298 +1,32 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="favicon.png">
-<title>Toolora - Free Online Tools</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolora - Free Online Calculators & Tools</title>
 <meta name="description" content="Free online calculators and smart tools. Calculate percentages, age, discounts, BMI, convert units and count words.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f8f9ff;color:#18213b}
-header{background:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}
-.logo{font-size:29px;font-weight:800;color:#5145d9}
-nav a{color:#555;text-decoration:none;margin-left:25px;font-size:14px}
-.hero{text-align:center;padding:75px 20px 55px;background:linear-gradient(120deg,#eff0ff,#f5eaff)}
-.hero h1{font-size:44px;margin-bottom:18px}
-.hero h1 span{color:#6355e8}
-.hero p{color:#68718b;font-size:17px;margin-bottom:28px}
-.search{width:min(550px,95%);padding:17px 20px;border:1px solid #ddd;border-radius:12px;font-size:16px}
-.container{max-width:1100px;margin:55px auto;padding:0 20px}
-.heading{margin-bottom:25px}
-.heading h2{font-size:25px}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
-.card{background:white;border:1px solid #eee;border-radius:17px;padding:27px;transition:.2s;box-shadow:0 5px 20px #20205008}
-.card:hover{transform:translateY(-5px)}
-.icon{width:53px;height:53px;border-radius:14px;background:#efedff;display:grid;place-items:center;font-size:27px;margin-bottom:20px}
-.card h3{font-size:19px;margin-bottom:10px}
-.card p{color:#777f95;font-size:14px;line-height:1.6}
-.card button{margin-top:20px;width:100%;padding:12px;background:#5145d9;color:white;border:0;border-radius:9px;font-size:15px;cursor:pointer}
-.calculator{display:none;background:white;padding:30px;border-radius:17px;margin-top:30px;box-shadow:0 5px 25px #0000000b}
-.calculator h2{margin-bottom:20px}
-input,textarea,select{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:9px;font-size:16px;font-family:Arial}
-textarea{min-height:150px;resize:vertical}
-.action{background:#5145d9;color:white;border:0;padding:13px;border-radius:9px;width:100%;margin-top:10px;cursor:pointer}
-.result{margin-top:18px;color:#198754;font-weight:bold;font-size:19px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-.stat{background:#f1f0ff;padding:15px;border-radius:10px;text-align:center}
-.stat strong{display:block;font-size:24px;color:#5145d9}
-.stat span{font-size:13px;color:#68718b}
-footer{text-align:center;padding:35px;color:#888;background:white;margin-top:60px}
-@media(max-width:600px){.hero h1{font-size:32px}nav{display:none}.stats{grid-template-columns:1fr}}
-</style>
+<link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
-
-<header>
-<div class="logo">Toolora.</div>
-<nav>
-<a href="#">Home</a>
-<a href="#tools">All Tools</a>
-<a href="#about">About</a>
-</nav>
-</header>
-
-<section class="hero">
-<h1>All your tools. <span>One place.</span></h1>
-<p>Simple, smart and free online tools for everyday life.</p>
-<input class="search" id="search" placeholder="Search for a tool..." oninput="filterTools()">
-</section>
-
-<main class="container" id="tools">
-<div class="heading"><h2>Explore Our Tools</h2></div>
-
-<div class="tools">
-
-<div class="card" data-name="percentage calculator">
-<div class="icon">🧮</div>
-<h3>Percentage Calculator</h3>
-<p>Calculate percentages quickly and easily.</p>
-<button onclick="showTool('percentage')">Open Tool →</button>
+<body><header class="site-header"><div class="header-inner">
+<a class="logo" href="index.html">Tool<span>ora</span>.</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<section class="hero"><h1>All your tools.<br><span class="gradient-text">One colorful place.</span></h1>
+<p>Simple, smart and free online tools for everyday life. Get quick answers with easy-to-use calculators and converters.</p>
+<div class="search-wrap"><input class="search" id="search" type="search" placeholder="Search for a tool..." aria-label="Search tools" oninput="filterTools()"></div></section>
+<main class="container" id="tools"><div class="section-heading"><div><h2>Explore our tools</h2><p>Useful tools, ready whenever you need them.</p></div></div>
+<div class="tools-grid"><article class="tool-card blue" data-tool="percentage calculator calculate a percentage of any number quickly and accurately."><div class="tool-icon" aria-hidden="true">🧮</div><h3>Percentage Calculator</h3><p>Calculate a percentage of any number quickly and accurately.</p><a href="percentage-calculator.html">Open tool <span aria-hidden="true">→</span></a></article>
+<article class="tool-card purple" data-tool="age calculator find your age in years, months and days from your date of birth."><div class="tool-icon" aria-hidden="true">🎂</div><h3>Age Calculator</h3><p>Find your age in years, months and days from your date of birth.</p><a href="age-calculator.html">Open tool <span aria-hidden="true">→</span></a></article>
+<article class="tool-card orange" data-tool="discount calculator work out sale prices and savings before you shop."><div class="tool-icon" aria-hidden="true">🏷️</div><h3>Discount Calculator</h3><p>Work out sale prices and savings before you shop.</p><a href="discount-calculator.html">Open tool <span aria-hidden="true">→</span></a></article>
+<article class="tool-card pink" data-tool="word counter count words, characters and sentences in your text as you type."><div class="tool-icon" aria-hidden="true">📝</div><h3>Word Counter</h3><p>Count words, characters and sentences in your text as you type.</p><a href="word-counter.html">Open tool <span aria-hidden="true">→</span></a></article>
+<article class="tool-card teal" data-tool="unit converter convert common length, weight and temperature measurements."><div class="tool-icon" aria-hidden="true">📏</div><h3>Unit Converter</h3><p>Convert common length, weight and temperature measurements.</p><a href="unit-converter.html">Open tool <span aria-hidden="true">→</span></a></article>
+<article class="tool-card green" data-tool="bmi calculator calculate adult body mass index using height and weight."><div class="tool-icon" aria-hidden="true">⚖️</div><h3>BMI Calculator</h3><p>Calculate adult Body Mass Index using height and weight.</p><a href="bmi-calculator.html">Open tool <span aria-hidden="true">→</span></a></article>
 </div>
-
-<div class="card" data-name="age calculator">
-<div class="icon">🎂</div>
-<h3>Age Calculator</h3>
-<p>Find your exact age in years and months.</p>
-<button onclick="showTool('age')">Open Tool →</button>
-</div>
-
-<div class="card" data-name="discount calculator">
-<div class="icon">🏷️</div>
-<h3>Discount Calculator</h3>
-<p>Calculate sale prices and savings instantly.</p>
-<button onclick="showTool('discount')">Open Tool →</button>
-</div>
-
-<div class="card" data-name="word counter">
-<div class="icon">📝</div>
-<h3>Word Counter</h3>
-<p>Count words, characters and sentences.</p>
-<button onclick="showTool('word')">Open Tool →</button>
-</div>
-
-<div class="card" data-name="unit converter">
-<div class="icon">📏</div>
-<h3>Unit Converter</h3>
-<p>Convert length, weight and temperature units.</p>
-<button onclick="showTool('unit')">Open Tool →</button>
-</div>
-
-<div class="card" data-name="bmi calculator body mass index">
-<div class="icon">⚖️</div>
-<h3>BMI Calculator</h3>
-<p>Calculate your Body Mass Index using height and weight.</p>
-<button onclick="showTool('bmi')">Open Tool →</button>
-</div>
-
-</div>
-
-<section class="calculator" id="percentage">
-<h2>Percentage Calculator</h2>
-<input type="number" id="num" placeholder="Enter number">
-<input type="number" id="percent" placeholder="Enter percentage">
-<button class="action" onclick="calcPercentage()">Calculate</button>
-<div class="result" id="pResult"></div>
-</section>
-
-<section class="calculator" id="age">
-<h2>Age Calculator</h2>
-<input type="date" id="birth">
-<button class="action" onclick="calcAge()">Calculate Age</button>
-<div class="result" id="aResult"></div>
-</section>
-
-<section class="calculator" id="discount">
-<h2>Discount Calculator</h2>
-<input type="number" id="price" placeholder="Original price">
-<input type="number" id="off" placeholder="Discount percentage">
-<button class="action" onclick="calcDiscount()">Calculate Price</button>
-<div class="result" id="dResult"></div>
-</section>
-
-<section class="calculator" id="word">
-<h2>Word Counter</h2>
-<p>Type or paste your text below.</p>
-<textarea id="wordText" placeholder="Start typing here..." oninput="countWords()"></textarea>
-<div class="stats">
-<div class="stat"><strong id="wordCount">0</strong><span>Words</span></div>
-<div class="stat"><strong id="charCount">0</strong><span>Characters</span></div>
-<div class="stat"><strong id="sentenceCount">0</strong><span>Sentences</span></div>
-</div>
-<button class="action" onclick="clearText()">Clear Text</button>
-</section>
-
-<section class="calculator" id="unit">
-<h2>Unit Converter</h2>
-<input type="number" id="unitValue" placeholder="Enter value">
-<select id="unitType" onchange="updateUnits()">
-<option value="length">Length</option>
-<option value="weight">Weight</option>
-<option value="temperature">Temperature</option>
-</select>
-<select id="fromUnit"></select>
-<select id="toUnit"></select>
-<button class="action" onclick="convertUnit()">Convert</button>
-<div class="result" id="unitResult"></div>
-</section>
-
-<section class="calculator" id="bmi">
-<h2>BMI Calculator</h2>
-<p>Enter your weight and height below.</p>
-<input type="number" id="bmiWeight" placeholder="Weight in kilograms (e.g. 70)" min="1" step="any">
-<input type="number" id="bmiHeight" placeholder="Height in centimeters (e.g. 175)" min="1" step="any">
-<button class="action" onclick="calcBMI()">Calculate BMI</button>
-<div class="result" id="bmiResult" aria-live="polite"></div>
-<p style="font-size:12px;color:#777;margin-top:15px">BMI is a screening measure, not a medical diagnosis. Adult categories may not apply to children or teenagers.</p>
-</section>
-
-</main>
-
-<footer id="about">
-<strong>Toolora.</strong>
-<p style="margin-top:10px">Smart tools for everyday life.</p>
-<p style="margin-top:10px">© 2026 Toolora. All rights reserved.</p>
-</footer>
-
-<script>
-function showTool(id){
-document.querySelectorAll('.calculator').forEach(x=>x.style.display='none');
-document.getElementById(id).style.display='block';
-document.getElementById(id).scrollIntoView({behavior:'smooth'});
-}
-
-function filterTools(){
-let q=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('.card').forEach(c=>{
-c.style.display=c.dataset.name.includes(q)?'block':'none';
-});
-}
-
-function calcPercentage(){
-let n=document.getElementById('num').value;
-let p=document.getElementById('percent').value;
-document.getElementById('pResult').innerText=n!==''&&p!==''?'Result: '+(Number(n)*Number(p)/100):'Please enter both values.';
-}
-
-function calcAge(){
-let v=document.getElementById('birth').value;
-let r=document.getElementById('aResult');
-if(!v){r.innerText='Please enter your birth date.';return;}
-let b=new Date(v+'T00:00:00'),t=new Date();
-if(b>t){r.innerText='Invalid birth date.';return;}
-let y=t.getFullYear()-b.getFullYear(),m=t.getMonth()-b.getMonth();
-if(t.getDate()<b.getDate())m--;
-if(m<0){y--;m+=12;}
-r.innerText='Your age: '+y+' years and '+m+' months.';
-}
-
-function calcDiscount(){
-let p=document.getElementById('price').value;
-let d=document.getElementById('off').value;
-let r=document.getElementById('dResult');
-if(p===''||d===''||Number(p)<0||Number(d)<0||Number(d)>100){r.innerText='Please enter valid values.';return;}
-r.innerText='Final price: '+(Number(p)*(1-Number(d)/100)).toFixed(2);
-}
-
-function countWords(){
-let text=document.getElementById('wordText').value;
-let words=text.trim()?text.trim().split(/\s+/).length:0;
-let sentences=text.trim()?text.split(/[.!?]+/).filter(s=>s.trim().length>0).length:0;
-document.getElementById('wordCount').innerText=words;
-document.getElementById('charCount').innerText=text.length;
-document.getElementById('sentenceCount').innerText=sentences;
-}
-
-function clearText(){
-document.getElementById('wordText').value='';
-countWords();
-}
-
-const units={
-length:{Kilometer:1000,Meter:1,Centimeter:0.01,Millimeter:0.001},
-weight:{Kilogram:1000,Gram:1,Milligram:0.001}
-};
-
-function updateUnits(){
-let type=document.getElementById('unitType').value;
-let from=document.getElementById('fromUnit');
-let to=document.getElementById('toUnit');
-let options=type==='temperature'?['Celsius','Fahrenheit']:Object.keys(units[type]);
-from.innerHTML='';
-to.innerHTML='';
-options.forEach(u=>{
-from.add(new Option(u,u));
-to.add(new Option(u,u));
-});
-if(options.length>1)to.selectedIndex=1;
-document.getElementById('unitResult').innerText='';
-}
-
-function convertUnit(){
-let value=document.getElementById('unitValue').value;
-let type=document.getElementById('unitType').value;
-let from=document.getElementById('fromUnit').value;
-let to=document.getElementById('toUnit').value;
-let result=document.getElementById('unitResult');
-
-if(value===''||!Number.isFinite(Number(value))){
-result.innerText='Please enter a valid number.';
-return;
-}
-
-let n=Number(value),answer;
-if(type==='temperature'){
-let c=from==='Celsius'?n:(n-32)*5/9;
-answer=to==='Celsius'?c:(c*9/5)+32;
-}else{
-answer=n*units[type][from]/units[type][to];
-}
-result.innerText='Result: '+Number(answer.toFixed(6))+' '+to;
-}
-
-function calcBMI(){
-let weight=document.getElementById('bmiWeight').value;
-let height=document.getElementById('bmiHeight').value;
-let result=document.getElementById('bmiResult');
-
-if(weight===''||height===''||Number(weight)<=0||Number(height)<=0){
-result.innerText='Please enter valid weight and height.';
-return;
-}
-
-let bmi=Number(weight)/Math.pow(Number(height)/100,2);
-let category='';
-
-if(bmi<18.5)category='Underweight';
-else if(bmi<25)category='Normal weight';
-else if(bmi<30)category='Overweight';
-else category='Obesity';
-
-result.innerText='Your BMI: '+bmi.toFixed(1)+' — '+category;
-}
-
-updateUnits();
-</script>
-</body>
-</html>
+<section class="content-panel" style="margin-top:38px"><h2>Free tools that make everyday tasks easier</h2><p>Toolora brings practical online calculators and utilities together in one simple place. Use the percentage calculator for quick maths, estimate your age, calculate discounts, count words, convert measurements or work out your adult BMI.</p><p>Our tools are designed to be straightforward and accessible. Choose a tool above to get started.</p></section>
+</main><footer class="site-footer"><div class="footer-inner">
+<div><div class="footer-brand">Toolora.</div><div class="copyright">Smart tools for everyday life.</div></div>
+<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+<div class="copyright">© 2026 Toolora. All rights reserved.</div>
+</div></footer><script src="tools.js"></script><script>filterTools();</script></body></html>
