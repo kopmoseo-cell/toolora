@@ -1,262 +1,314 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Free Unit Converter Online | Toolora</title>
 <meta name="description" content="Convert length, weight and temperature units instantly with Toolora's free online unit converter.">
+
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/unit-converter.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
+
+<style>
+.converter-box {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #222;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.converter-box label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: bold;
+}
+
+.converter-box input,
+.converter-box select {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background: #fff;
+  color: #222;
+}
+
+.converter-result {
+  margin-top: 20px;
+  padding: 18px;
+  min-height: 45px;
+  border-radius: 12px;
+  background: #f0f4ff;
+  color: #222;
+  font-size: 18px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+</style>
 </head>
 
 <body>
 
 <header class="site-header">
-<div class="header-inner">
-<a class="logo" href="index.html">Tool<span>ora</span>.</a>
-<nav aria-label="Main navigation">
-<a href="index.html">Home</a>
-<a href="index.html#tools">All tools</a>
-<a href="about.html">About</a>
-<a href="privacy.html">Privacy</a>
-<a href="contact.html">Contact us</a>
-</nav>
-</div>
+  <div class="header-inner">
+    <a class="logo" href="index.html">Tool<span>ora</span>.</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#tools">All tools</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="contact.html">Contact us</a>
+    </nav>
+  </div>
 </header>
 
 <section class="page-hero">
-<h1><span class="gradient-text">Unit Converter</span></h1>
-<p>Convert length, weight and temperature units quickly and easily with this free online unit converter.</p>
+  <h1><span class="gradient-text">Unit Converter</span></h1>
+  <p>Convert length, weight and temperature units quickly and easily with our free online converter.</p>
 </section>
 
 <main class="container">
 
-<section class="tool-panel">
+  <section class="converter-box">
 
-<h2>Convert Units</h2>
+    <h2>Convert Units</h2>
 
-<div class="field">
-<label for="category">Choose conversion type</label>
-<select id="category" onchange="updateUnits()" style="width:100%;padding:14px;border-radius:10px;font-size:16px;">
-<option value="length">Length</option>
-<option value="weight">Weight</option>
-<option value="temperature">Temperature</option>
-</select>
-</div>
+    <label for="category">Conversion Type</label>
+    <select id="category" onchange="updateUnits()">
+      <option value="length">Length</option>
+      <option value="weight">Weight</option>
+      <option value="temperature">Temperature</option>
+    </select>
 
-<div class="field">
-<label for="value">Enter value</label>
-<input id="value" type="number" step="any" placeholder="Enter a number">
-</div>
+    <label for="value">Enter Value</label>
+    <input
+      type="number"
+      id="value"
+      step="any"
+      placeholder="Enter a number"
+    >
 
-<div class="field">
-<label for="fromUnit">From</label>
-<select id="fromUnit" style="width:100%;padding:14px;border-radius:10px;font-size:16px;">
-<option value="meter">Meter</option>
-<option value="kilometer">Kilometer</option>
-<option value="centimeter">Centimeter</option>
-<option value="mile">Mile</option>
-<option value="foot">Foot</option>
-<option value="inch">Inch</option>
-</select>
-</div>
+    <label for="fromUnit">From</label>
+    <select id="fromUnit">
+      <option value="meter">Meter</option>
+      <option value="kilometer">Kilometer</option>
+      <option value="centimeter">Centimeter</option>
+      <option value="mile">Mile</option>
+      <option value="foot">Foot</option>
+      <option value="inch">Inch</option>
+    </select>
 
-<div class="field">
-<label for="toUnit">To</label>
-<select id="toUnit" style="width:100%;padding:14px;border-radius:10px;font-size:16px;">
-<option value="kilometer">Kilometer</option>
-<option value="meter">Meter</option>
-<option value="centimeter">Centimeter</option>
-<option value="mile">Mile</option>
-<option value="foot">Foot</option>
-<option value="inch">Inch</option>
-</select>
-</div>
+    <label for="toUnit">To</label>
+    <select id="toUnit">
+      <option value="kilometer">Kilometer</option>
+      <option value="meter">Meter</option>
+      <option value="centimeter">Centimeter</option>
+      <option value="mile">Mile</option>
+      <option value="foot">Foot</option>
+      <option value="inch">Inch</option>
+    </select>
 
-<input
-type="button"
-value="CONVERT UNITS"
-onclick="convertUnits()"
-style="display:block !important;width:100% !important;height:60px !important;background:#3568f5 !important;color:white !important;border:0 !important;border-radius:12px !important;font-size:18px !important;font-weight:bold !important;margin:20px 0 !important;cursor:pointer !important;visibility:visible !important;opacity:1 !important;box-shadow:0 5px 14px rgba(53,104,245,0.25) !important;"
->
+    <!-- MAIN CALCULATE BUTTON -->
+    <input
+      type="button"
+      value="CONVERT UNITS"
+      onclick="convertUnits()"
+      style="display:block !important;width:100% !important;height:60px !important;background:#3568f5 !important;color:#ffffff !important;border:0 !important;border-radius:12px !important;font-size:18px !important;font-weight:bold !important;margin:20px 0 !important;cursor:pointer !important;visibility:visible !important;opacity:1 !important;box-shadow:0 5px 14px rgba(53,104,245,0.25) !important;"
+    >
 
-<div id="result" class="tool-result" aria-live="polite">
-Your conversion result will appear here.
-</div>
+    <div id="result" class="converter-result" aria-live="polite">
+      Your conversion result will appear here.
+    </div>
 
-</section>
+  </section>
 
-<section style="margin-top:40px;line-height:1.8">
+  <section style="margin-top:40px;line-height:1.8">
 
-<h2>What Is a Unit Converter?</h2>
+    <h2>What Is a Unit Converter?</h2>
 
-<p>A unit converter is a tool that changes a measurement from one unit to another. It helps you convert measurements such as meters to kilometers, kilograms to grams and Celsius to Fahrenheit.</p>
+    <p>A unit converter is an online tool that changes measurements from one unit to another. It makes it easier to convert length, weight and temperature values without performing manual calculations.</p>
 
-<h2>Available Conversion Types</h2>
+    <h2>Available Conversion Types</h2>
 
-<ul>
-<li><strong>Length:</strong> Convert meters, kilometers, centimeters, miles, feet and inches.</li>
-<li><strong>Weight:</strong> Convert kilograms, grams, pounds and ounces.</li>
-<li><strong>Temperature:</strong> Convert Celsius, Fahrenheit and Kelvin.</li>
-</ul>
+    <ul>
+      <li><strong>Length:</strong> Meters, kilometers, centimeters, miles, feet and inches.</li>
+      <li><strong>Weight:</strong> Kilograms, grams, pounds and ounces.</li>
+      <li><strong>Temperature:</strong> Celsius, Fahrenheit and Kelvin.</li>
+    </ul>
 
-<h2>How to Use This Unit Converter</h2>
+    <h2>How to Use This Unit Converter</h2>
 
-<ol>
-<li>Select a conversion category.</li>
-<li>Enter the value you want to convert.</li>
-<li>Choose the original unit.</li>
-<li>Choose the target unit.</li>
-<li>Click the Convert Units button to see the result.</li>
-</ol>
+    <ol>
+      <li>Choose the conversion type.</li>
+      <li>Enter the number you want to convert.</li>
+      <li>Select the original unit.</li>
+      <li>Select the target unit.</li>
+      <li>Click the Convert Units button to see the answer.</li>
+    </ol>
 
-<h2>Unit Conversion Examples</h2>
+    <h2>Unit Conversion Examples</h2>
 
-<ul>
-<li>1 kilometer = 1,000 meters.</li>
-<li>1 meter = 100 centimeters.</li>
-<li>1 kilogram = 1,000 grams.</li>
-<li>1 mile = approximately 1.60934 kilometers.</li>
-<li>0°C = 32°F.</li>
-<li>100°C = 212°F.</li>
-</ul>
+    <ul>
+      <li>1 kilometer = 1,000 meters.</li>
+      <li>1 meter = 100 centimeters.</li>
+      <li>1 kilogram = 1,000 grams.</li>
+      <li>1 mile = approximately 1.60934 kilometers.</li>
+      <li>0°C = 32°F.</li>
+      <li>100°C = 212°F.</li>
+    </ul>
 
-<h2>Why Use an Online Unit Converter?</h2>
+    <h2>Why Use an Online Unit Converter?</h2>
 
-<p>An online unit converter makes everyday calculations easier. It can help with school assignments, cooking measurements, travel distances, fitness measurements and many other tasks.</p>
+    <p>An online unit converter helps with everyday calculations, school assignments, travel planning, cooking measurements and many other tasks. It provides quick results and reduces calculation errors.</p>
 
-<h2>Frequently Asked Questions</h2>
+    <h2>Frequently Asked Questions</h2>
 
-<h3>1. Is this unit converter free?</h3>
-<p>Yes. Toolora's unit converter is free to use without registration.</p>
+    <h3>1. Is this unit converter free?</h3>
+    <p>Yes. Toolora's unit converter is free to use without registration.</p>
 
-<h3>2. Which units can I convert?</h3>
-<p>You can convert length, weight and temperature units, including meters, kilometers, kilograms, pounds, Celsius and Fahrenheit.</p>
+    <h3>2. Which units can I convert?</h3>
+    <p>You can convert length, weight and temperature units, including meters, kilometers, kilograms, pounds, Celsius and Fahrenheit.</p>
 
-<h3>3. Can I convert kilometers to miles?</h3>
-<p>Yes. Choose Length, enter your value, select Kilometer as the original unit and Mile as the target unit.</p>
+    <h3>3. Can I convert kilometers to miles?</h3>
+    <p>Yes. Select Length, enter your value, choose Kilometer as the original unit and Mile as the target unit.</p>
 
-<h3>4. Can I convert Celsius to Fahrenheit?</h3>
-<p>Yes. Select Temperature and choose Celsius and Fahrenheit from the unit lists.</p>
+    <h3>4. Can I convert Celsius to Fahrenheit?</h3>
+    <p>Yes. Select Temperature and choose Celsius and Fahrenheit from the unit lists.</p>
 
-<h3>5. Does the converter work on mobile devices?</h3>
-<p>Yes. The tool works on smartphones, tablets and desktop computers.</p>
+    <h3>5. Does this converter work on mobile devices?</h3>
+    <p>Yes. You can use it on smartphones, tablets and desktop computers.</p>
 
-<h3>6. Do I need to download anything?</h3>
-<p>No. You can use the converter directly in your web browser.</p>
+    <h3>6. Do I need to download anything?</h3>
+    <p>No. The converter works directly in your web browser.</p>
 
-</section>
+  </section>
 
-<div style="text-align:center;margin-top:30px">
-<a class="button secondary" href="index.html#tools">← Back to all tools</a>
-</div>
+  <div style="text-align:center;margin-top:30px">
+    <a href="index.html#tools">← Back to all tools</a>
+  </div>
 
 </main>
 
 <footer class="site-footer">
-<div class="footer-inner">
+  <div class="footer-inner">
 
-<div>
-<div class="footer-brand">Toolora.</div>
-<div class="copyright">Smart tools for everyday life.</div>
-</div>
+    <div>
+      <div class="footer-brand">Toolora.</div>
+      <div class="copyright">Smart tools for everyday life.</div>
+    </div>
 
-<div class="footer-links">
-<a href="index.html">Home</a>
-<a href="about.html">About us</a>
-<a href="privacy.html">Privacy policy</a>
-<a href="terms.html">Terms of use</a>
-<a href="contact.html">Contact us</a>
-</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About us</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="contact.html">Contact us</a>
+    </div>
 
-<div class="copyright">© 2026 Toolora. All rights reserved.</div>
+    <div class="copyright">
+      © 2026 Toolora. All rights reserved.
+    </div>
 
-</div>
+  </div>
 </footer>
 
 <script>
 const unitOptions = {
   length: [
-    ['meter', 'Meter'],
-    ['kilometer', 'Kilometer'],
-    ['centimeter', 'Centimeter'],
-    ['mile', 'Mile'],
-    ['foot', 'Foot'],
-    ['inch', 'Inch']
+    ["meter", "Meter"],
+    ["kilometer", "Kilometer"],
+    ["centimeter", "Centimeter"],
+    ["mile", "Mile"],
+    ["foot", "Foot"],
+    ["inch", "Inch"]
   ],
+
   weight: [
-    ['kilogram', 'Kilogram'],
-    ['gram', 'Gram'],
-    ['pound', 'Pound'],
-    ['ounce', 'Ounce']
+    ["kilogram", "Kilogram"],
+    ["gram", "Gram"],
+    ["pound", "Pound"],
+    ["ounce", "Ounce"]
   ],
+
   temperature: [
-    ['celsius', 'Celsius'],
-    ['fahrenheit', 'Fahrenheit'],
-    ['kelvin', 'Kelvin']
+    ["celsius", "Celsius"],
+    ["fahrenheit", "Fahrenheit"],
+    ["kelvin", "Kelvin"]
   ]
 };
 
 function updateUnits() {
-  const category = document.getElementById('category').value;
-  const fromSelect = document.getElementById('fromUnit');
-  const toSelect = document.getElementById('toUnit');
+  const category = document.getElementById("category").value;
+  const fromSelect = document.getElementById("fromUnit");
+  const toSelect = document.getElementById("toUnit");
 
-  fromSelect.innerHTML = '';
-  toSelect.innerHTML = '';
+  fromSelect.innerHTML = "";
+  toSelect.innerHTML = "";
 
   unitOptions[category].forEach(function(unit) {
-    const fromOption = document.createElement('option');
-    fromOption.value = unit[0];
-    fromOption.textContent = unit[1];
-    fromSelect.appendChild(fromOption);
+    const option1 = document.createElement("option");
+    option1.value = unit[0];
+    option1.textContent = unit[1];
+    fromSelect.appendChild(option1);
 
-    const toOption = document.createElement('option');
-    toOption.value = unit[0];
-    toOption.textContent = unit[1];
-    toSelect.appendChild(toOption);
+    const option2 = document.createElement("option");
+    option2.value = unit[0];
+    option2.textContent = unit[1];
+    toSelect.appendChild(option2);
   });
 
-  if (category === 'length') {
-    fromSelect.value = 'meter';
-    toSelect.value = 'kilometer';
-  } else if (category === 'weight') {
-    fromSelect.value = 'kilogram';
-    toSelect.value = 'gram';
-  } else {
-    fromSelect.value = 'celsius';
-    toSelect.value = 'fahrenheit';
+  if (category === "length") {
+    fromSelect.value = "meter";
+    toSelect.value = "kilometer";
   }
 
-  document.getElementById('result').textContent =
-    'Your conversion result will appear here.';
+  if (category === "weight") {
+    fromSelect.value = "kilogram";
+    toSelect.value = "gram";
+  }
+
+  if (category === "temperature") {
+    fromSelect.value = "celsius";
+    toSelect.value = "fahrenheit";
+  }
+
+  document.getElementById("result").textContent =
+    "Your conversion result will appear here.";
 }
 
 function convertUnits() {
-  const valueField = document.getElementById('value');
-  const category = document.getElementById('category').value;
-  const fromUnit = document.getElementById('fromUnit').value;
-  const toUnit = document.getElementById('toUnit').value;
-  const result = document.getElementById('result');
+  const valueInput = document.getElementById("value");
+  const category = document.getElementById("category").value;
+  const fromUnit = document.getElementById("fromUnit").value;
+  const toUnit = document.getElementById("toUnit").value;
+  const result = document.getElementById("result");
 
-  if (valueField.value === '') {
-    result.textContent = 'Please enter a value to convert.';
+  if (valueInput.value === "") {
+    result.textContent = "Please enter a value first.";
     return;
   }
 
-  const value = Number(valueField.value);
+  const value = Number(valueInput.value);
 
   if (!Number.isFinite(value)) {
-    result.textContent = 'Please enter a valid number.';
+    result.textContent = "Please enter a valid number.";
     return;
   }
 
   let converted;
 
-  if (category === 'length') {
+  if (category === "length") {
     const factors = {
       meter: 1,
       kilometer: 1000,
@@ -269,7 +321,7 @@ function convertUnits() {
     converted = value * factors[fromUnit] / factors[toUnit];
   }
 
-  else if (category === 'weight') {
+  else if (category === "weight") {
     const factors = {
       kilogram: 1,
       gram: 0.001,
@@ -280,20 +332,20 @@ function convertUnits() {
     converted = value * factors[fromUnit] / factors[toUnit];
   }
 
-  else if (category === 'temperature') {
+  else if (category === "temperature") {
     let celsius;
 
-    if (fromUnit === 'celsius') {
+    if (fromUnit === "celsius") {
       celsius = value;
-    } else if (fromUnit === 'fahrenheit') {
+    } else if (fromUnit === "fahrenheit") {
       celsius = (value - 32) * 5 / 9;
     } else {
       celsius = value - 273.15;
     }
 
-    if (toUnit === 'celsius') {
+    if (toUnit === "celsius") {
       converted = celsius;
-    } else if (toUnit === 'fahrenheit') {
+    } else if (toUnit === "fahrenheit") {
       converted = (celsius * 9 / 5) + 32;
     } else {
       converted = celsius + 273.15;
@@ -301,20 +353,20 @@ function convertUnits() {
   }
 
   if (!Number.isFinite(converted)) {
-    result.textContent = 'Unable to calculate this conversion.';
+    result.textContent = "Unable to calculate this conversion.";
     return;
   }
 
-  const fromName = document.getElementById('fromUnit')
-    .selectedOptions[0].textContent;
-  const toName = document.getElementById('toUnit')
-    .selectedOptions[0].textContent;
+  const fromName =
+    document.getElementById("fromUnit").selectedOptions[0].textContent;
+
+  const toName =
+    document.getElementById("toUnit").selectedOptions[0].textContent;
 
   result.textContent =
-    value + ' ' + fromName + ' = ' +
-    Number(converted.toFixed(8)) + ' ' + toName;
+    value + " " + fromName + " = " +
+    Number(converted.toFixed(8)) + " " + toName;
 }
-
 </script>
 
 </body>
