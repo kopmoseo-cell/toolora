@@ -1,23 +1,179 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Percentage Calculator Online | Toolora</title>
-<meta name="description" content="Use this free percentage calculator to find a percentage of any number. Enter a value and percentage to get an instant result.">
+<title>Percentage Calculator Online | Free Tool - Toolora</title>
+<meta name="description" content="Calculate any percentage of a number instantly with Toolora's free percentage calculator. Learn the percentage formula and see practical examples.">
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/percentage-calculator.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body><header class="site-header"><div class="header-inner">
+
+<body>
+
+<header class="site-header">
+<div class="header-inner">
 <a class="logo" href="index.html">Tool<span>ora</span>.</a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
-</div></header>
-<section class="page-hero"><h1><span class="gradient-text">Percentage calculator</span></h1><p>Use this free percentage calculator to find a percentage of any number. Enter a value and percentage to get an instant result.</p></section>
-<main class="container"><section class="tool-panel"><h2>Percentage calculator</h2><div class="field"><label for="number">Number</label><input id="number" type="number" step="any" placeholder="e.g. 250"></div><div class="field"><label for="percent">Percentage (%)</label><input id="percent" type="number" step="any" placeholder="e.g. 15"></div><button class="button" onclick="calculatePercentage()">Calculate percentage</button><div class="tool-result" id="result" aria-live="polite">Your result will appear here.</div></section>
-<div style="text-align:center;margin-top:24px"><a class="button secondary" href="index.html#tools">← Back to all tools</a></div></main>
-<footer class="site-footer"><div class="footer-inner">
-<div><div class="footer-brand">Toolora.</div><div class="copyright">Smart tools for everyday life.</div></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="index.html#tools">All tools</a>
+<a href="about.html">About</a>
+<a href="privacy.html">Privacy</a>
+<a href="contact.html">Contact us</a>
+</nav>
+</div>
+</header>
+
+<section class="page-hero">
+<h1><span class="gradient-text">Percentage Calculator</span></h1>
+<p>Calculate a percentage of any number quickly and easily. Enter your number and percentage to get an instant result using our free online percentage calculator.</p>
+</section>
+
+<main class="container">
+
+<section class="tool-panel">
+<h2>Calculate a Percentage</h2>
+
+<div class="field">
+<label for="number">Number</label>
+<input id="number" type="number" step="any" placeholder="e.g. 250">
+</div>
+
+<div class="field">
+<label for="percent">Percentage (%)</label>
+<input id="percent" type="number" step="any" placeholder="e.g. 15">
+</div>
+
+<button class="button" onclick="calculatePercentage()">Calculate percentage</button>
+
+<div class="tool-result" id="result" aria-live="polite">
+Your result will appear here.
+</div>
+</section>
+
+<section style="margin-top:40px;line-height:1.8">
+<h2>What Is a Percentage?</h2>
+<p>A percentage is a way of expressing a number as a fraction of 100. The word percentage means "per hundred." It is commonly represented by the % symbol.</p>
+
+<p>For example, 25% means 25 out of every 100. Percentages are used in many everyday situations, including shopping discounts, exam scores, financial calculations, statistics, and comparing quantities.</p>
+
+<h2>How to Calculate a Percentage</h2>
+<p>To find a percentage of a number, multiply the number by the percentage and then divide the result by 100.</p>
+
+<div style="padding:18px;margin:20px 0;border-radius:12px;background:rgba(100,100,100,0.08)">
+<strong>Percentage formula:</strong>
+<p style="font-size:1.1em;margin-bottom:0">Result = (Number × Percentage) ÷ 100</p>
+</div>
+
+<p>For example, to calculate 15% of 250:</p>
+<ol>
+<li>Multiply 250 by 15.</li>
+<li>Divide the result (3,750) by 100.</li>
+<li>The answer is 37.5.</li>
+</ol>
+
+<p>Our calculator performs this calculation automatically, so you do not need to work it out manually.</p>
+
+<h2>Percentage Calculation Examples</h2>
+<p>Here are a few examples showing how the calculator works:</p>
+
+<div style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;text-align:left">
+<thead>
+<tr>
+<th style="padding:12px;border-bottom:1px solid #ccc">Number</th>
+<th style="padding:12px;border-bottom:1px solid #ccc">Percentage</th>
+<th style="padding:12px;border-bottom:1px solid #ccc">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">100</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">10%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">10</td>
+</tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">200</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">25%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">50</td>
+</tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">500</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">20%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">100</td>
+</tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">250</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">15%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">37.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>Where Are Percentages Used?</h2>
+<p>Percentages are useful in many everyday activities. Some common examples include:</p>
+
+<ul>
+<li><strong>Shopping discounts:</strong> Finding how much money you save during a sale.</li>
+<li><strong>School and exams:</strong> Calculating grades and test scores.</li>
+<li><strong>Personal finance:</strong> Understanding interest rates and percentage changes.</li>
+<li><strong>Business:</strong> Comparing sales, profits, and expenses.</li>
+<li><strong>Everyday calculations:</strong> Comparing parts of a total amount.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>1. How do I calculate 20% of a number?</h3>
+<p>Enter your number in the Number field, type 20 in the Percentage field, and click Calculate percentage. The calculator will show 20% of your number.</p>
+
+<h3>2. What is the formula for calculating percentages?</h3>
+<p>The formula is: (Number × Percentage) ÷ 100. For example, 20% of 150 is (150 × 20) ÷ 100 = 30.</p>
+
+<h3>3. Can I calculate a percentage of a decimal number?</h3>
+<p>Yes. The calculator accepts decimal numbers, so you can enter values such as 12.5 or 37.75.</p>
+
+<h3>4. Is this percentage calculator free?</h3>
+<p>Yes. Toolora's percentage calculator is free to use online. You can perform calculations without paying or installing an application.</p>
+
+<h3>5. Do I need to download anything?</h3>
+<p>No. The calculator works directly in your web browser. Simply open the page, enter your values, and calculate your result.</p>
+
+<h3>6. Can I use this calculator on my phone?</h3>
+<p>Yes. The page is designed to work on different screen sizes, including smartphones, tablets, and desktop computers.</p>
+
+</section>
+
+<div style="text-align:center;margin-top:30px">
+<a class="button secondary" href="index.html#tools">← Back to all tools</a>
+</div>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-inner">
+
+<div>
+<div class="footer-brand">Toolora.</div>
+<div class="copyright">Smart tools for everyday life.</div>
+</div>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+<a href="contact.html">Contact us</a>
+</div>
+
 <div class="copyright">© 2026 Toolora. All rights reserved.</div>
-</div></footer><script src="tools.js"></script></body></html>
+
+</div>
+</footer>
+
+<script src="tools.js"></script>
+
+</body>
+</html>
