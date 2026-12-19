@@ -1,23 +1,197 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Discount Calculator Online | Toolora</title>
-<meta name="description" content="Calculate a discounted price and see how much money you save. Enter the original price and discount percentage.">
+
+<title>Free Discount Calculator Online | Toolora</title>
+<meta name="description" content="Calculate sale prices, discounts and savings instantly with Toolora's free online discount calculator.">
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/discount-calculator.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body><header class="site-header"><div class="header-inner">
+
+<body>
+
+<header class="site-header">
+<div class="header-inner">
 <a class="logo" href="index.html">Tool<span>ora</span>.</a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
-</div></header>
-<section class="page-hero"><h1><span class="gradient-text">Discount calculator</span></h1><p>Calculate a discounted price and see how much money you save. Enter the original price and discount percentage.</p></section>
-<main class="container"><section class="tool-panel"><h2>Discount calculator</h2><div class="field"><label for="price">Original price</label><input id="price" type="number" min="0" step="any" placeholder="e.g. 100"></div><div class="field"><label for="discount">Discount (%)</label><input id="discount" type="number" min="0" max="100" step="any" placeholder="e.g. 20"></div><button class="button" onclick="calculateDiscount()">Calculate discount</button><div class="tool-result" id="result" aria-live="polite">Your discounted price will appear here.</div></section>
-<div style="text-align:center;margin-top:24px"><a class="button secondary" href="index.html#tools">← Back to all tools</a></div></main>
-<footer class="site-footer"><div class="footer-inner">
-<div><div class="footer-brand">Toolora.</div><div class="copyright">Smart tools for everyday life.</div></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="index.html#tools">All tools</a>
+<a href="about.html">About</a>
+<a href="privacy.html">Privacy</a>
+<a href="contact.html">Contact us</a>
+</nav>
+</div>
+</header>
+
+<section class="page-hero">
+<h1><span class="gradient-text">Discount Calculator</span></h1>
+<p>Calculate the final price after a discount and find out how much money you save with our free online discount calculator.</p>
+</section>
+
+<main class="container">
+
+<section class="tool-panel">
+<h2>Calculate Your Discount</h2>
+
+<div class="field">
+<label for="price">Original price</label>
+<input id="price" type="number" min="0" step="any" placeholder="e.g. 100">
+</div>
+
+<div class="field">
+<label for="discount">Discount (%)</label>
+<input id="discount" type="number" min="0" max="100" step="any" placeholder="e.g. 20">
+</div>
+
+<input
+type="button"
+value="CALCULATE DISCOUNT"
+onclick="calculateDiscount()"
+style="display:block !important;width:100% !important;height:60px !important;background:#3568f5 !important;color:white !important;border:0 !important;border-radius:12px !important;font-size:18px !important;font-weight:bold !important;margin:20px 0 !important;cursor:pointer !important;visibility:visible !important;opacity:1 !important;box-shadow:0 5px 14px rgba(53,104,245,0.25) !important;"
+>
+
+<div class="tool-result" id="result" aria-live="polite">
+Your discounted price will appear here.
+</div>
+</section>
+
+<section style="margin-top:40px;line-height:1.8">
+
+<h2>What Is a Discount Calculator?</h2>
+<p>A discount calculator helps you find the amount you save when buying a product or service at a reduced price. It calculates the discount amount and the final price you need to pay.</p>
+
+<h2>How to Calculate a Discount</h2>
+<p>To calculate a discounted price, multiply the original price by the discount percentage and divide by 100. Then subtract the discount amount from the original price.</p>
+
+<div style="padding:18px;margin:20px 0;border-radius:12px;background:rgba(100,100,100,0.08)">
+<strong>Discount formulas:</strong>
+<p>Discount amount = Original price × Discount percentage ÷ 100</p>
+<p style="margin-bottom:0">Final price = Original price − Discount amount</p>
+</div>
+
+<h2>Discount Calculation Example</h2>
+<p>Imagine a product costs $100 and has a 20% discount.</p>
+<ol>
+<li>Original price: $100.</li>
+<li>Discount amount: $100 × 20 ÷ 100 = $20.</li>
+<li>Final price: $100 − $20 = $80.</li>
+</ol>
+<p>You save $20 and pay $80.</p>
+
+<h2>Discount Examples</h2>
+
+<div style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;text-align:left">
+<thead>
+<tr>
+<th style="padding:12px;border-bottom:1px solid #ccc">Original price</th>
+<th style="padding:12px;border-bottom:1px solid #ccc">Discount</th>
+<th style="padding:12px;border-bottom:1px solid #ccc">Savings</th>
+<th style="padding:12px;border-bottom:1px solid #ccc">Final price</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="padding:12px;border-bottom:1px solid #ccc">$100</td><td style="padding:12px;border-bottom:1px solid #ccc">10%</td><td style="padding:12px;border-bottom:1px solid #ccc">$10</td><td style="padding:12px;border-bottom:1px solid #ccc">$90</td></tr>
+<tr><td style="padding:12px;border-bottom:1px solid #ccc">$200</td><td style="padding:12px;border-bottom:1px solid #ccc">25%</td><td style="padding:12px;border-bottom:1px solid #ccc">$50</td><td style="padding:12px;border-bottom:1px solid #ccc">$150</td></tr>
+<tr><td style="padding:12px;border-bottom:1px solid #ccc">$500</td><td style="padding:12px;border-bottom:1px solid #ccc">20%</td><td style="padding:12px;border-bottom:1px solid #ccc">$100</td><td style="padding:12px;border-bottom:1px solid #ccc">$400</td></tr>
+<tr><td style="padding:12px;border-bottom:1px solid #ccc">$80</td><td style="padding:12px;border-bottom:1px solid #ccc">50%</td><td style="padding:12px;border-bottom:1px solid #ccc">$40</td><td style="padding:12px;border-bottom:1px solid #ccc">$40</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Why Use an Online Discount Calculator?</h2>
+<ul>
+<li><strong>Save time:</strong> Calculate sale prices quickly.</li>
+<li><strong>Compare offers:</strong> Understand which discount gives you better savings.</li>
+<li><strong>Plan shopping:</strong> Know how much you will pay before buying.</li>
+<li><strong>Easy to use:</strong> Enter two values and get your result.</li>
+<li><strong>Free:</strong> No registration or download required.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>1. How do I calculate 20% off a price?</h3>
+<p>Multiply the original price by 20 and divide by 100. Subtract the result from the original price to find the final price.</p>
+
+<h3>2. How do I calculate the discount amount?</h3>
+<p>Multiply the original price by the discount percentage and divide by 100.</p>
+
+<h3>3. Can I calculate a 100% discount?</h3>
+<p>Yes. A 100% discount means the entire original price is deducted, so the final price is zero.</p>
+
+<h3>4. Can I use decimal discount percentages?</h3>
+<p>Yes. You can enter values such as 12.5% or 17.75%.</p>
+
+<h3>5. Is this discount calculator free?</h3>
+<p>Yes. Toolora's discount calculator is free to use online.</p>
+
+<h3>6. Does this calculator work on mobile devices?</h3>
+<p>Yes. You can use it on smartphones, tablets and desktop computers.</p>
+
+</section>
+
+<div style="text-align:center;margin-top:30px">
+<a class="button secondary" href="index.html#tools">← Back to all tools</a>
+</div>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-inner">
+
+<div>
+<div class="footer-brand">Toolora.</div>
+<div class="copyright">Smart tools for everyday life.</div>
+</div>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+<a href="contact.html">Contact us</a>
+</div>
+
 <div class="copyright">© 2026 Toolora. All rights reserved.</div>
-</div></footer><script src="tools.js"></script></body></html>
+
+</div>
+</footer>
+
+<script>
+function calculateDiscount() {
+  const priceField = document.getElementById('price');
+  const discountField = document.getElementById('discount');
+  const result = document.getElementById('result');
+
+  const priceValue = priceField.value;
+  const discountValue = discountField.value;
+
+  if (priceValue === '' || discountValue === '') {
+    result.textContent = 'Please enter the original price and discount.';
+    return;
+  }
+
+  const price = Number(priceValue);
+  const discount = Number(discountValue);
+
+  if (!Number.isFinite(price) || !Number.isFinite(discount) ||
+      price < 0 || discount < 0 || discount > 100) {
+    result.textContent = 'Enter a price of 0 or more and a discount from 0 to 100%.';
+    return;
+  }
+
+  const savings = price * discount / 100;
+  const finalPrice = price - savings;
+
+  result.textContent =
+    'Final price: ' + finalPrice.toFixed(2) +
+    ' | You save: ' + savings.toFixed(2);
+}
+</script>
+
+</body>
+</html>
