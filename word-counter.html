@@ -1,23 +1,192 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Word Counter Online | Toolora</title>
-<meta name="description" content="Count words, characters and sentences instantly with this free online word counter. Your text is processed in your browser.">
+
+<title>Free Word Counter Online | Toolora</title>
+<meta name="description" content="Count words, characters, sentences and paragraphs instantly with Toolora's free online word counter.">
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/word-counter.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body><header class="site-header"><div class="header-inner">
+
+<body>
+
+<header class="site-header">
+<div class="header-inner">
 <a class="logo" href="index.html">Tool<span>ora</span>.</a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
-</div></header>
-<section class="page-hero"><h1><span class="gradient-text">Word counter</span></h1><p>Count words, characters and sentences instantly with this free online word counter. Your text is processed in your browser.</p></section>
-<main class="container"><section class="tool-panel"><h2>Word counter</h2><div class="field"><label for="text">Your text</label><textarea id="text" oninput="countText()" placeholder="Type or paste your text here..."></textarea></div><div class="stats"><div class="stat"><strong id="words">0</strong><span>Words</span></div><div class="stat"><strong id="characters">0</strong><span>Characters</span></div><div class="stat"><strong id="sentences">0</strong><span>Sentences</span></div></div><button class="button secondary" style="margin-top:14px" onclick="clearText()">Clear text</button><p class="note">Your text stays in your browser and is not uploaded by this tool.</p></section>
-<div style="text-align:center;margin-top:24px"><a class="button secondary" href="index.html#tools">← Back to all tools</a></div></main>
-<footer class="site-footer"><div class="footer-inner">
-<div><div class="footer-brand">Toolora.</div><div class="copyright">Smart tools for everyday life.</div></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="index.html#tools">All tools</a>
+<a href="about.html">About</a>
+<a href="privacy.html">Privacy</a>
+<a href="contact.html">Contact us</a>
+</nav>
+</div>
+</header>
+
+<section class="page-hero">
+<h1><span class="gradient-text">Word Counter</span></h1>
+<p>Count words, characters, sentences and paragraphs in your text instantly with this free online tool.</p>
+</section>
+
+<main class="container">
+
+<section class="tool-panel">
+
+<h2>Count Your Text</h2>
+
+<div class="field">
+<label for="textInput">Enter or paste your text</label>
+<textarea
+id="textInput"
+rows="9"
+placeholder="Type or paste your text here..."
+style="width:100%;min-height:200px;padding:15px;border-radius:12px;border:1px solid #ccc;font-size:16px;resize:vertical;"
+></textarea>
+</div>
+
+<input
+type="button"
+value="COUNT WORDS"
+onclick="countWords()"
+style="display:block !important;width:100% !important;height:60px !important;background:#3568f5 !important;color:white !important;border:0 !important;border-radius:12px !important;font-size:18px !important;font-weight:bold !important;margin:20px 0 !important;cursor:pointer !important;visibility:visible !important;opacity:1 !important;box-shadow:0 5px 14px rgba(53,104,245,0.25) !important;"
+>
+
+<div id="result" class="tool-result" aria-live="polite">
+Your text statistics will appear here.
+</div>
+
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:15px;">
+<input
+type="button"
+value="CLEAR TEXT"
+onclick="clearText()"
+style="display:block !important;flex:1 !important;min-width:120px !important;height:48px !important;background:#64748b !important;color:white !important;border:0 !important;border-radius:10px !important;font-size:15px !important;font-weight:bold !important;cursor:pointer !important;"
+>
+</div>
+
+</section>
+
+<section style="margin-top:40px;line-height:1.8">
+
+<h2>What Is a Word Counter?</h2>
+
+<p>A word counter is an online tool that counts the number of words in a piece of text. It can also measure characters, sentences and paragraphs. Writers, students, bloggers and professionals use word counters to check the length of their content.</p>
+
+<h2>How to Use This Word Counter</h2>
+
+<ol>
+<li>Type or paste your text into the text box.</li>
+<li>Click the Count Words button.</li>
+<li>View your word, character, sentence and paragraph counts.</li>
+<li>Click Clear Text when you want to start again.</li>
+</ol>
+
+<h2>What Does This Tool Count?</h2>
+
+<ul>
+<li><strong>Words:</strong> The number of words separated by spaces.</li>
+<li><strong>Characters:</strong> The total number of characters, including spaces.</li>
+<li><strong>Characters without spaces:</strong> The number of characters excluding whitespace.</li>
+<li><strong>Sentences:</strong> An estimate based on sentence-ending punctuation.</li>
+<li><strong>Paragraphs:</strong> The number of non-empty text blocks.</li>
+</ul>
+
+<h2>Why Is Word Count Important?</h2>
+
+<p>Word count helps writers follow content requirements, manage article length and organize their writing. Students may need to meet assignment limits, while bloggers and website owners often use word counts when preparing articles and other content.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>1. Is this word counter free?</h3>
+<p>Yes. Toolora's word counter is free to use and does not require registration.</p>
+
+<h3>2. Does it count characters?</h3>
+<p>Yes. It counts all characters, including spaces, and also provides a separate count without spaces.</p>
+
+<h3>3. Can I count words in long text?</h3>
+<p>Yes. You can paste or type long text into the text area and calculate its statistics.</p>
+
+<h3>4. Does this tool work on mobile phones?</h3>
+<p>Yes. You can use the word counter on smartphones, tablets and desktop computers.</p>
+
+<h3>5. Does punctuation affect the word count?</h3>
+<p>Punctuation attached to a word does not normally create an additional word. Words are counted based on groups of non-whitespace characters.</p>
+
+<h3>6. Is my text uploaded to a server?</h3>
+<p>This calculator processes the text directly in your browser using JavaScript. It does not need to send your text to a server to calculate the statistics.</p>
+
+</section>
+
+<div style="text-align:center;margin-top:30px">
+<a class="button secondary" href="index.html#tools">← Back to all tools</a>
+</div>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-inner">
+
+<div>
+<div class="footer-brand">Toolora.</div>
+<div class="copyright">Smart tools for everyday life.</div>
+</div>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+<a href="contact.html">Contact us</a>
+</div>
+
 <div class="copyright">© 2026 Toolora. All rights reserved.</div>
-</div></footer><script src="tools.js"></script><script>countText();</script></body></html>
+
+</div>
+</footer>
+
+<script>
+function countWords() {
+
+  const text = document.getElementById('textInput').value;
+  const result = document.getElementById('result');
+
+  const trimmedText = text.trim();
+
+  if (trimmedText === '') {
+    result.innerHTML = 'Please enter some text first.';
+    return;
+  }
+
+  const words = trimmedText.split(/\s+/).filter(Boolean).length;
+  const characters = text.length;
+  const charactersWithoutSpaces = text.replace(/\s/g, '').length;
+
+  const sentences = trimmedText
+    .split(/[.!?]+/)
+    .filter(sentence => sentence.trim().length > 0).length;
+
+  const paragraphs = text
+    .split(/\n\s*\n/)
+    .filter(paragraph => paragraph.trim().length > 0).length;
+
+  result.innerHTML =
+    '<strong>Words:</strong> ' + words +
+    '<br><strong>Characters:</strong> ' + characters +
+    '<br><strong>Characters without spaces:</strong> ' + charactersWithoutSpaces +
+    '<br><strong>Sentences:</strong> ' + sentences +
+    '<br><strong>Paragraphs:</strong> ' + paragraphs;
+}
+
+function clearText() {
+  document.getElementById('textInput').value = '';
+  document.getElementById('result').textContent =
+    'Your text statistics will appear here.';
+}
+</script>
+
+</body>
+</html>
