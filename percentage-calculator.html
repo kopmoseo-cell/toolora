@@ -4,11 +4,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Percentage Calculator Online | Free Tool - Toolora</title>
-<meta name="description" content="Calculate any percentage of a number instantly with Toolora's free percentage calculator. Learn the percentage formula and see practical examples.">
+
+<title>Free Percentage Calculator Online | Toolora</title>
+<meta name="description" content="Calculate any percentage of a number instantly with Toolora's free online percentage calculator. Learn the formula and explore practical examples.">
+
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/percentage-calculator.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
+
+<style>
+.percentage-button {
+  display: block !important;
+  width: 100% !important;
+  min-height: 55px !important;
+  margin-top: 20px !important;
+  padding: 15px !important;
+  background: #3568f5 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  font-size: 17px !important;
+  font-weight: bold !important;
+  cursor: pointer !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.percentage-button:hover {
+  background: #254fc9 !important;
+}
+</style>
 </head>
 
 <body>
@@ -16,6 +40,7 @@
 <header class="site-header">
 <div class="header-inner">
 <a class="logo" href="index.html">Tool<span>ora</span>.</a>
+
 <nav aria-label="Main navigation">
 <a href="index.html">Home</a>
 <a href="index.html#tools">All tools</a>
@@ -28,7 +53,7 @@
 
 <section class="page-hero">
 <h1><span class="gradient-text">Percentage Calculator</span></h1>
-<p>Calculate a percentage of any number quickly and easily. Enter your number and percentage to get an instant result using our free online percentage calculator.</p>
+<p>Calculate a percentage of any number quickly and easily. Enter your number and percentage to get an instant result using our free online calculator.</p>
 </section>
 
 <main class="container">
@@ -46,7 +71,12 @@
 <input id="percent" type="number" step="any" placeholder="e.g. 15">
 </div>
 
-<button class="button" onclick="calculatePercentage()">Calculate percentage</button>
+<button
+type="button"
+class="percentage-button"
+onclick="runPercentageCalculation()">
+Calculate Percentage
+</button>
 
 <div class="tool-result" id="result" aria-live="polite">
 Your result will appear here.
@@ -54,13 +84,16 @@ Your result will appear here.
 </section>
 
 <section style="margin-top:40px;line-height:1.8">
-<h2>What Is a Percentage?</h2>
-<p>A percentage is a way of expressing a number as a fraction of 100. The word percentage means "per hundred." It is commonly represented by the % symbol.</p>
 
-<p>For example, 25% means 25 out of every 100. Percentages are used in many everyday situations, including shopping discounts, exam scores, financial calculations, statistics, and comparing quantities.</p>
+<h2>What Is a Percentage?</h2>
+
+<p>A percentage is a way of expressing a number as a fraction of 100. The word percentage means "per hundred" and is represented by the % symbol.</p>
+
+<p>For example, 25% means 25 out of every 100. Percentages are commonly used in shopping discounts, exam scores, financial calculations, statistics, and everyday comparisons.</p>
 
 <h2>How to Calculate a Percentage</h2>
-<p>To find a percentage of a number, multiply the number by the percentage and then divide the result by 100.</p>
+
+<p>To find a percentage of a number, multiply the number by the percentage and divide the result by 100.</p>
 
 <div style="padding:18px;margin:20px 0;border-radius:12px;background:rgba(100,100,100,0.08)">
 <strong>Percentage formula:</strong>
@@ -68,16 +101,18 @@ Your result will appear here.
 </div>
 
 <p>For example, to calculate 15% of 250:</p>
+
 <ol>
 <li>Multiply 250 by 15.</li>
-<li>Divide the result (3,750) by 100.</li>
+<li>Divide 3,750 by 100.</li>
 <li>The answer is 37.5.</li>
 </ol>
 
-<p>Our calculator performs this calculation automatically, so you do not need to work it out manually.</p>
+<p>The calculator above performs this calculation automatically.</p>
 
 <h2>Percentage Calculation Examples</h2>
-<p>Here are a few examples showing how the calculator works:</p>
+
+<p>Here are some examples:</p>
 
 <div style="overflow-x:auto">
 <table style="width:100%;border-collapse:collapse;text-align:left">
@@ -114,35 +149,34 @@ Your result will appear here.
 </div>
 
 <h2>Where Are Percentages Used?</h2>
-<p>Percentages are useful in many everyday activities. Some common examples include:</p>
 
 <ul>
-<li><strong>Shopping discounts:</strong> Finding how much money you save during a sale.</li>
-<li><strong>School and exams:</strong> Calculating grades and test scores.</li>
-<li><strong>Personal finance:</strong> Understanding interest rates and percentage changes.</li>
-<li><strong>Business:</strong> Comparing sales, profits, and expenses.</li>
-<li><strong>Everyday calculations:</strong> Comparing parts of a total amount.</li>
+<li><strong>Shopping discounts:</strong> Calculate how much money you save during a sale.</li>
+<li><strong>School and exams:</strong> Calculate grades and test scores.</li>
+<li><strong>Personal finance:</strong> Understand interest rates and percentage changes.</li>
+<li><strong>Business:</strong> Compare sales, profits, and expenses.</li>
+<li><strong>Everyday calculations:</strong> Compare parts of a total amount.</li>
 </ul>
 
 <h2>Frequently Asked Questions</h2>
 
 <h3>1. How do I calculate 20% of a number?</h3>
-<p>Enter your number in the Number field, type 20 in the Percentage field, and click Calculate percentage. The calculator will show 20% of your number.</p>
+<p>Enter your number, type 20 in the percentage field, and click Calculate Percentage. The result will appear below the button.</p>
 
 <h3>2. What is the formula for calculating percentages?</h3>
-<p>The formula is: (Number × Percentage) ÷ 100. For example, 20% of 150 is (150 × 20) ÷ 100 = 30.</p>
+<p>The formula is (Number × Percentage) ÷ 100. For example, 20% of 150 is 30.</p>
 
 <h3>3. Can I calculate a percentage of a decimal number?</h3>
-<p>Yes. The calculator accepts decimal numbers, so you can enter values such as 12.5 or 37.75.</p>
+<p>Yes. You can enter decimal values such as 12.5 or 37.75.</p>
 
 <h3>4. Is this percentage calculator free?</h3>
-<p>Yes. Toolora's percentage calculator is free to use online. You can perform calculations without paying or installing an application.</p>
+<p>Yes. Toolora's percentage calculator is free to use online.</p>
 
 <h3>5. Do I need to download anything?</h3>
-<p>No. The calculator works directly in your web browser. Simply open the page, enter your values, and calculate your result.</p>
+<p>No. The calculator works directly in your web browser.</p>
 
 <h3>6. Can I use this calculator on my phone?</h3>
-<p>Yes. The page is designed to work on different screen sizes, including smartphones, tablets, and desktop computers.</p>
+<p>Yes. The page works on smartphones, tablets, and desktop computers.</p>
 
 </section>
 
@@ -172,6 +206,30 @@ Your result will appear here.
 
 </div>
 </footer>
+
+<script>
+function runPercentageCalculation() {
+  const numberField = document.getElementById('number');
+  const percentField = document.getElementById('percent');
+  const result = document.getElementById('result');
+
+  const numberValue = numberField.value;
+  const percentValue = percentField.value;
+
+  if (numberValue === '' || percentValue === '') {
+    result.textContent = 'Please enter both numbers.';
+    return;
+  }
+
+  const number = Number(numberValue);
+  const percent = Number(percentValue);
+
+  const answer = (number * percent) / 100;
+
+  result.textContent = percent + '% of ' + number + ' = ' +
+    answer.toLocaleString(undefined, {maximumFractionDigits: 6});
+}
+</script>
 
 <script src="tools.js"></script>
 
