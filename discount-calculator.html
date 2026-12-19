@@ -17,6 +17,7 @@
 <header class="site-header">
 <div class="header-inner">
 <a class="logo" href="index.html">Tool<span>ora</span>.</a>
+
 <nav aria-label="Main navigation">
 <a href="index.html">Home</a>
 <a href="index.html#tools">All tools</a>
@@ -35,6 +36,7 @@
 <main class="container">
 
 <section class="tool-panel">
+
 <h2>Calculate Your Discount</h2>
 
 <div class="field">
@@ -57,14 +59,17 @@ style="display:block !important;width:100% !important;height:60px !important;bac
 <div class="tool-result" id="result" aria-live="polite">
 Your discounted price will appear here.
 </div>
+
 </section>
 
 <section style="margin-top:40px;line-height:1.8">
 
 <h2>What Is a Discount Calculator?</h2>
+
 <p>A discount calculator helps you find the amount you save when buying a product or service at a reduced price. It calculates the discount amount and the final price you need to pay.</p>
 
 <h2>How to Calculate a Discount</h2>
+
 <p>To calculate a discounted price, multiply the original price by the discount percentage and divide by 100. Then subtract the discount amount from the original price.</p>
 
 <div style="padding:18px;margin:20px 0;border-radius:12px;background:rgba(100,100,100,0.08)">
@@ -74,12 +79,15 @@ Your discounted price will appear here.
 </div>
 
 <h2>Discount Calculation Example</h2>
+
 <p>Imagine a product costs $100 and has a 20% discount.</p>
+
 <ol>
 <li>Original price: $100.</li>
 <li>Discount amount: $100 × 20 ÷ 100 = $20.</li>
 <li>Final price: $100 − $20 = $80.</li>
 </ol>
+
 <p>You save $20 and pay $80.</p>
 
 <h2>Discount Examples</h2>
@@ -95,15 +103,36 @@ Your discounted price will appear here.
 </tr>
 </thead>
 <tbody>
-<tr><td style="padding:12px;border-bottom:1px solid #ccc">$100</td><td style="padding:12px;border-bottom:1px solid #ccc">10%</td><td style="padding:12px;border-bottom:1px solid #ccc">$10</td><td style="padding:12px;border-bottom:1px solid #ccc">$90</td></tr>
-<tr><td style="padding:12px;border-bottom:1px solid #ccc">$200</td><td style="padding:12px;border-bottom:1px solid #ccc">25%</td><td style="padding:12px;border-bottom:1px solid #ccc">$50</td><td style="padding:12px;border-bottom:1px solid #ccc">$150</td></tr>
-<tr><td style="padding:12px;border-bottom:1px solid #ccc">$500</td><td style="padding:12px;border-bottom:1px solid #ccc">20%</td><td style="padding:12px;border-bottom:1px solid #ccc">$100</td><td style="padding:12px;border-bottom:1px solid #ccc">$400</td></tr>
-<tr><td style="padding:12px;border-bottom:1px solid #ccc">$80</td><td style="padding:12px;border-bottom:1px solid #ccc">50%</td><td style="padding:12px;border-bottom:1px solid #ccc">$40</td><td style="padding:12px;border-bottom:1px solid #ccc">$40</td></tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">$100</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">10%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$10</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$90</td>
+</tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">$200</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">25%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$50</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$150</td>
+</tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">$500</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">20%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$100</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$400</td>
+</tr>
+<tr>
+<td style="padding:12px;border-bottom:1px solid #ccc">$80</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">50%</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$40</td>
+<td style="padding:12px;border-bottom:1px solid #ccc">$40</td>
+</tr>
 </tbody>
 </table>
 </div>
 
 <h2>Why Use an Online Discount Calculator?</h2>
+
 <ul>
 <li><strong>Save time:</strong> Calculate sale prices quickly.</li>
 <li><strong>Compare offers:</strong> Understand which discount gives you better savings.</li>
@@ -163,6 +192,7 @@ Your discounted price will appear here.
 
 <script>
 function calculateDiscount() {
+
   const priceField = document.getElementById('price');
   const discountField = document.getElementById('discount');
   const result = document.getElementById('result');
@@ -178,8 +208,13 @@ function calculateDiscount() {
   const price = Number(priceValue);
   const discount = Number(discountValue);
 
-  if (!Number.isFinite(price) || !Number.isFinite(discount) ||
-      price < 0 || discount < 0 || discount > 100) {
+  if (
+    !Number.isFinite(price) ||
+    !Number.isFinite(discount) ||
+    price < 0 ||
+    discount < 0 ||
+    discount > 100
+  ) {
     result.textContent = 'Enter a price of 0 or more and a discount from 0 to 100%.';
     return;
   }
