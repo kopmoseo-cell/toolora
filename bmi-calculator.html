@@ -1,23 +1,299 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BMI Calculator Online | Toolora</title>
-<meta name="description" content="Calculate Body Mass Index (BMI) using height and weight. This calculator is intended for adults and is for general information only.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free BMI Calculator Online | Toolora</title>
+<meta name="description" content="Calculate your Body Mass Index (BMI) using your height and weight with Toolora's free online BMI calculator.">
+
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/bmi-calculator.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
+
+<style>
+.bmi-box {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #222;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.bmi-box label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: bold;
+}
+
+.bmi-box input,
+.bmi-box select {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background: #fff;
+  color: #222;
+}
+
+.bmi-result {
+  margin-top: 20px;
+  padding: 18px;
+  min-height: 45px;
+  border-radius: 12px;
+  background: #f0f4ff;
+  color: #222;
+  font-size: 18px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+</style>
 </head>
-<body><header class="site-header"><div class="header-inner">
-<a class="logo" href="index.html">Tool<span>ora</span>.</a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
-</div></header>
-<section class="page-hero"><h1><span class="gradient-text">BMI calculator</span></h1><p>Calculate Body Mass Index (BMI) using height and weight. This calculator is intended for adults and is for general information only.</p></section>
-<main class="container"><section class="tool-panel"><h2>BMI calculator</h2><div class="field"><label for="weight">Weight (kg)</label><input id="weight" type="number" min="0" step="any" placeholder="e.g. 70"></div><div class="field"><label for="height">Height (cm)</label><input id="height" type="number" min="0" step="any" placeholder="e.g. 175"></div><button class="button" onclick="calculateBMI()">Calculate BMI</button><div class="tool-result" id="result" aria-live="polite">Your BMI result will appear here.</div><p class="note">BMI is a screening measure, not a medical diagnosis. Adult categories may not apply to children or teenagers.</p></section>
-<div style="text-align:center;margin-top:24px"><a class="button secondary" href="index.html#tools">← Back to all tools</a></div></main>
-<footer class="site-footer"><div class="footer-inner">
-<div><div class="footer-brand">Toolora.</div><div class="copyright">Smart tools for everyday life.</div></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
-<div class="copyright">© 2026 Toolora. All rights reserved.</div>
-</div></footer><script src="tools.js"></script></body></html>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Tool<span>ora</span>.</a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#tools">All tools</a>
+      <a href="about.html">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="contact.html">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <h1><span class="gradient-text">BMI Calculator</span></h1>
+  <p>Calculate your Body Mass Index using your height and weight with our free online BMI calculator.</p>
+</section>
+
+<main class="container">
+
+  <section class="bmi-box">
+
+    <h2>Calculate Your BMI</h2>
+
+    <label for="unit">Choose measurement system</label>
+    <select id="unit" onchange="changeUnits()">
+      <option value="metric">Metric (kg and cm)</option>
+      <option value="imperial">Imperial (lb and inches)</option>
+    </select>
+
+    <label for="weight" id="weightLabel">Weight (kg)</label>
+    <input
+      type="number"
+      id="weight"
+      min="0"
+      step="any"
+      placeholder="Enter your weight"
+    >
+
+    <label for="height" id="heightLabel">Height (cm)</label>
+    <input
+      type="number"
+      id="height"
+      min="0"
+      step="any"
+      placeholder="Enter your height"
+    >
+
+    <!-- MAIN CALCULATE BUTTON -->
+    <input
+      type="button"
+      value="CALCULATE BMI"
+      onclick="calculateBMI()"
+      style="display:block !important;width:100% !important;height:60px !important;background:#3568f5 !important;color:#ffffff !important;border:0 !important;border-radius:12px !important;font-size:18px !important;font-weight:bold !important;margin:20px 0 !important;cursor:pointer !important;visibility:visible !important;opacity:1 !important;box-shadow:0 5px 14px rgba(53,104,245,0.25) !important;"
+    >
+
+    <div id="result" class="bmi-result" aria-live="polite">
+      Your BMI result will appear here.
+    </div>
+
+  </section>
+
+  <section style="margin-top:40px;line-height:1.8">
+
+    <h2>What Is BMI?</h2>
+
+    <p>Body Mass Index (BMI) is a screening measurement calculated using a person's weight and height. It is commonly used as an initial indicator of weight categories in adults.</p>
+
+    <h2>How Is BMI Calculated?</h2>
+
+    <p>For metric measurements, BMI is calculated by dividing weight in kilograms by height in meters squared.</p>
+
+    <p><strong>BMI = Weight (kg) ÷ Height (m)²</strong></p>
+
+    <p>For imperial measurements, BMI can be calculated using weight in pounds and height in inches.</p>
+
+    <h2>Adult BMI Categories</h2>
+
+    <ul>
+      <li><strong>Below 18.5:</strong> Underweight range.</li>
+      <li><strong>18.5 to 24.9:</strong> Healthy weight range.</li>
+      <li><strong>25 to 29.9:</strong> Overweight range.</li>
+      <li><strong>30 or higher:</strong> Obesity range.</li>
+    </ul>
+
+    <p>These categories are general screening ranges for adults aged 20 and older. BMI does not directly measure body fat and should not be used alone to determine someone's health.</p>
+
+    <h2>How to Use This BMI Calculator</h2>
+
+    <ol>
+      <li>Choose Metric or Imperial measurements.</li>
+      <li>Enter your weight.</li>
+      <li>Enter your height.</li>
+      <li>Click the Calculate BMI button.</li>
+      <li>Read your BMI result and its general adult category.</li>
+    </ol>
+
+    <h2>Why Is BMI Useful?</h2>
+
+    <p>BMI is a simple screening tool that can help provide an initial picture of weight relative to height. Healthcare professionals may use it alongside other measurements and health information.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Is this BMI calculator free?</h3>
+    <p>Yes. Toolora's BMI calculator is free to use online.</p>
+
+    <h3>2. What is a healthy adult BMI range?</h3>
+    <p>A BMI from 18.5 to 24.9 is generally classified as the healthy weight range for adults aged 20 and older.</p>
+
+    <h3>3. Is BMI a diagnosis?</h3>
+    <p>No. BMI is a screening measure, not a diagnosis. It does not account for every factor that affects health.</p>
+
+    <h3>4. Can I use pounds and inches?</h3>
+    <p>Yes. Select the Imperial measurement system to enter weight in pounds and height in inches.</p>
+
+    <h3>5. Is BMI interpreted the same way for children?</h3>
+    <p>No. Children and teenagers require age- and sex-specific BMI interpretation. This calculator is intended for adults aged 20 and older.</p>
+
+    <h3>6. Does this calculator replace medical advice?</h3>
+    <p>No. For personal health questions or concerns about your weight, consult a qualified healthcare professional.</p>
+
+  </section>
+
+  <div style="text-align:center;margin-top:30px">
+    <a href="index.html#tools">← Back to all tools</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <div>
+      <div class="footer-brand">Toolora.</div>
+      <div class="copyright">Smart tools for everyday life.</div>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About us</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="contact.html">Contact us</a>
+    </div>
+
+    <div class="copyright">
+      © 2026 Toolora. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+function changeUnits() {
+  const unit = document.getElementById("unit").value;
+
+  const weightLabel = document.getElementById("weightLabel");
+  const heightLabel = document.getElementById("heightLabel");
+
+  const weightInput = document.getElementById("weight");
+  const heightInput = document.getElementById("height");
+
+  if (unit === "metric") {
+    weightLabel.textContent = "Weight (kg)";
+    heightLabel.textContent = "Height (cm)";
+    weightInput.placeholder = "Enter your weight in kg";
+    heightInput.placeholder = "Enter your height in cm";
+  } else {
+    weightLabel.textContent = "Weight (lb)";
+    heightLabel.textContent = "Height (inches)";
+    weightInput.placeholder = "Enter your weight in pounds";
+    heightInput.placeholder = "Enter your height in inches";
+  }
+
+  document.getElementById("result").textContent =
+    "Your BMI result will appear here.";
+}
+
+function calculateBMI() {
+  const weightInput = document.getElementById("weight");
+  const heightInput = document.getElementById("height");
+  const unit = document.getElementById("unit").value;
+  const result = document.getElementById("result");
+
+  if (weightInput.value === "" || heightInput.value === "") {
+    result.textContent = "Please enter both your weight and height.";
+    return;
+  }
+
+  const weight = Number(weightInput.value);
+  const height = Number(heightInput.value);
+
+  if (
+    !Number.isFinite(weight) ||
+    !Number.isFinite(height) ||
+    weight <= 0 ||
+    height <= 0
+  ) {
+    result.textContent = "Please enter valid positive numbers for weight and height.";
+    return;
+  }
+
+  let bmi;
+
+  if (unit === "metric") {
+    const heightInMeters = height / 100;
+    bmi = weight / (heightInMeters * heightInMeters);
+  } else {
+    bmi = 703 * weight / (height * height);
+  }
+
+  if (!Number.isFinite(bmi)) {
+    result.textContent = "Unable to calculate BMI. Please check your values.";
+    return;
+  }
+
+  let category;
+
+  if (bmi < 18.5) {
+    category = "Underweight range";
+  } else if (bmi < 25) {
+    category = "Healthy weight range";
+  } else if (bmi < 30) {
+    category = "Overweight range";
+  } else {
+    category = "Obesity range";
+  }
+
+  result.innerHTML =
+    "<strong>Your BMI: " + bmi.toFixed(1) + "</strong>" +
+    "<br>Adult category: " + category +
+    "<br><small>This is a screening result, not a medical diagnosis.</small>";
+}
+</script>
+
+</body>
+</html>
