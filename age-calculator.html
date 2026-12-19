@@ -1,23 +1,136 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Age Calculator Online | Toolora</title>
-<meta name="description" content="Find your exact age in years, months and days with this free online age calculator. Choose your date of birth to calculate your age.">
+
+<title>Free Age Calculator Online | Toolora</title>
+<meta name="description" content="Calculate your exact age in years, months and days with Toolora's free online age calculator.">
 <link rel="canonical" href="https://kopmoseo-cell.github.io/toolora/age-calculator.html">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body><header class="site-header"><div class="header-inner">
+
+<body>
+
+<header class="site-header">
+<div class="header-inner">
 <a class="logo" href="index.html">Tool<span>ora</span>.</a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="index.html#tools">All tools</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav>
-</div></header>
-<section class="page-hero"><h1><span class="gradient-text">Age calculator</span></h1><p>Find your exact age in years, months and days with this free online age calculator. Choose your date of birth to calculate your age.</p></section>
-<main class="container"><section class="tool-panel"><h2>Age calculator</h2><div class="field"><label for="birth">Date of birth</label><input id="birth" type="date"></div><button class="button" onclick="calculateAge()">Calculate my age</button><div class="tool-result" id="result" aria-live="polite">Your age will appear here.</div></section>
-<div style="text-align:center;margin-top:24px"><a class="button secondary" href="index.html#tools">← Back to all tools</a></div></main>
-<footer class="site-footer"><div class="footer-inner">
-<div><div class="footer-brand">Toolora.</div><div class="copyright">Smart tools for everyday life.</div></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="index.html#tools">All tools</a>
+<a href="about.html">About</a>
+<a href="privacy.html">Privacy</a>
+<a href="contact.html">Contact us</a>
+</nav>
+</div>
+</header>
+
+<section class="page-hero">
+<h1><span class="gradient-text">Age Calculator</span></h1>
+<p>Find your exact age in years, months and days. Enter your date of birth and calculate your age instantly with our free online tool.</p>
+</section>
+
+<main class="container">
+
+<section class="tool-panel">
+<h2>Calculate Your Age</h2>
+
+<div class="field">
+<label for="birth">Date of birth</label>
+<input id="birth" type="date">
+</div>
+
+<input
+type="button"
+value="CALCULATE MY AGE"
+onclick="calculateAge()"
+style="display:block !important;width:100% !important;height:60px !important;background:#3568f5 !important;color:white !important;border:0 !important;border-radius:12px !important;font-size:18px !important;font-weight:bold !important;margin:20px 0 !important;cursor:pointer !important;visibility:visible !important;opacity:1 !important;box-shadow:0 5px 14px rgba(53,104,245,0.25) !important;"
+>
+
+<div class="tool-result" id="result" aria-live="polite">
+Your age will appear here.
+</div>
+</section>
+
+<section style="margin-top:40px;line-height:1.8">
+
+<h2>What Is an Age Calculator?</h2>
+<p>An age calculator is an online tool that calculates how much time has passed between your date of birth and a selected date. It can show your age in years, months and days.</p>
+
+<h2>How to Calculate Your Age</h2>
+<p>Calculating your exact age manually can be difficult because months have different numbers of days and leap years add an extra day to February.</p>
+<p>Our age calculator makes the process easier. Simply:</p>
+<ol>
+<li>Select your date of birth.</li>
+<li>Click the Calculate My Age button.</li>
+<li>Your age will appear in years, months and days.</li>
+</ol>
+
+<h2>Example of Age Calculation</h2>
+<p>For example, if someone was born on January 15, 2000, their age on January 15, 2025 would be exactly 25 years.</p>
+<p>The calculator uses calendar dates to calculate completed years, months and remaining days.</p>
+
+<h2>Why Use an Online Age Calculator?</h2>
+<ul>
+<li><strong>Quick results:</strong> Calculate your age in seconds.</li>
+<li><strong>Easy to use:</strong> Just select your birth date.</li>
+<li><strong>Detailed answer:</strong> See your age in years, months and days.</li>
+<li><strong>Free access:</strong> No payment or download required.</li>
+<li><strong>Mobile friendly:</strong> Use it on phones, tablets and computers.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>1. How can I calculate my exact age?</h3>
+<p>Enter your date of birth into the calculator and click Calculate My Age. Your age will be displayed in years, months and days.</p>
+
+<h3>2. Does this calculator account for leap years?</h3>
+<p>Yes. The calculation uses actual calendar dates, including leap years.</p>
+
+<h3>3. Can I calculate someone else's age?</h3>
+<p>Yes. You can enter any valid date of birth to calculate that person's age.</p>
+
+<h3>4. Is this age calculator free?</h3>
+<p>Yes. You can use Toolora's age calculator for free without downloading anything.</p>
+
+<h3>5. Can I use the calculator on my phone?</h3>
+<p>Yes. The calculator works on smartphones, tablets and desktop computers.</p>
+
+<h3>6. What happens if I enter a future date?</h3>
+<p>The calculator will show an error message because a future date cannot be used as a date of birth.</p>
+
+</section>
+
+<div style="text-align:center;margin-top:30px">
+<a class="button secondary" href="index.html#tools">← Back to all tools</a>
+</div>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-inner">
+
+<div>
+<div class="footer-brand">Toolora.</div>
+<div class="copyright">Smart tools for everyday life.</div>
+</div>
+
+<div class="footer-links">
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+<a href="contact.html">Contact us</a>
+</div>
+
 <div class="copyright">© 2026 Toolora. All rights reserved.</div>
-</div></footer><script src="tools.js"></script></body></html>
+
+</div>
+</footer>
+
+<script src="tools.js"></script>
+
+</body>
+</html>
