@@ -29,7 +29,7 @@
 
 <section class="page-hero">
 <h1><span class="gradient-text">Age Calculator</span></h1>
-<p>Find your exact age in years, months and days. Enter your date of birth and calculate your age instantly with our free online tool.</p>
+<p>Find your exact age in years, months and days with our free online age calculator.</p>
 </section>
 
 <main class="container">
@@ -57,11 +57,10 @@ Your age will appear here.
 <section style="margin-top:40px;line-height:1.8">
 
 <h2>What Is an Age Calculator?</h2>
-<p>An age calculator is an online tool that calculates how much time has passed between your date of birth and a selected date. It can show your age in years, months and days.</p>
+<p>An age calculator is an online tool that calculates the time between your date of birth and today. It displays your age in years, months and days.</p>
 
 <h2>How to Calculate Your Age</h2>
 <p>Calculating your exact age manually can be difficult because months have different numbers of days and leap years add an extra day to February.</p>
-<p>Our age calculator makes the process easier. Simply:</p>
 <ol>
 <li>Select your date of birth.</li>
 <li>Click the Calculate My Age button.</li>
@@ -69,7 +68,7 @@ Your age will appear here.
 </ol>
 
 <h2>Example of Age Calculation</h2>
-<p>For example, if someone was born on January 15, 2000, their age on January 15, 2025 would be exactly 25 years.</p>
+<p>If someone was born on January 15, 2000, their age on January 15, 2025 would be exactly 25 years.</p>
 <p>The calculator uses calendar dates to calculate completed years, months and remaining days.</p>
 
 <h2>Why Use an Online Age Calculator?</h2>
@@ -84,19 +83,19 @@ Your age will appear here.
 <h2>Frequently Asked Questions</h2>
 
 <h3>1. How can I calculate my exact age?</h3>
-<p>Enter your date of birth into the calculator and click Calculate My Age. Your age will be displayed in years, months and days.</p>
+<p>Enter your date of birth and click Calculate My Age. Your age will be displayed in years, months and days.</p>
 
 <h3>2. Does this calculator account for leap years?</h3>
 <p>Yes. The calculation uses actual calendar dates, including leap years.</p>
 
 <h3>3. Can I calculate someone else's age?</h3>
-<p>Yes. You can enter any valid date of birth to calculate that person's age.</p>
+<p>Yes. Enter any valid date of birth to calculate that person's age.</p>
 
 <h3>4. Is this age calculator free?</h3>
-<p>Yes. You can use Toolora's age calculator for free without downloading anything.</p>
+<p>Yes. Toolora's age calculator is free to use online.</p>
 
 <h3>5. Can I use the calculator on my phone?</h3>
-<p>Yes. The calculator works on smartphones, tablets and desktop computers.</p>
+<p>Yes. It works on smartphones, tablets and desktop computers.</p>
 
 <h3>6. What happens if I enter a future date?</h3>
 <p>The calculator will show an error message because a future date cannot be used as a date of birth.</p>
@@ -111,7 +110,6 @@ Your age will appear here.
 
 <footer class="site-footer">
 <div class="footer-inner">
-
 <div>
 <div class="footer-brand">Toolora.</div>
 <div class="copyright">Smart tools for everyday life.</div>
@@ -126,11 +124,46 @@ Your age will appear here.
 </div>
 
 <div class="copyright">© 2026 Toolora. All rights reserved.</div>
-
 </div>
 </footer>
 
-<script src="tools.js"></script>
+<script>
+function calculateAge() {
+  const birthValue = document.getElementById('birth').value;
+  const result = document.getElementById('result');
+
+  if (!birthValue) {
+    result.textContent = 'Please choose your date of birth.';
+    return;
+  }
+
+  const birth = new Date(birthValue + 'T00:00:00');
+  const today = new Date();
+
+  today.setHours(0, 0, 0, 0);
+
+  if (birth > today) {
+    result.textContent = 'Date of birth cannot be in the future.';
+    return;
+  }
+
+  let years = today.getFullYear() - birth.getFullYear();
+  let months = today.getMonth() - birth.getMonth();
+  let days = today.getDate() - birth.getDate();
+
+  if (days < 0) {
+    months--;
+    days += new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+  }
+
+  if (months < 0) {
+    years--;
+    months += 12;
+  }
+
+  result.textContent = 'Your age is ' + years + ' years, ' + months + ' months and ' + days + ' days.';
+}
+</script>
 
 </body>
 </html>
