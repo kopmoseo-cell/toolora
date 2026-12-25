@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -39,7 +39,7 @@
 
 <div class="field">
 <label for="birth">Date of birth</label>
-<input id="birth" type="date">
+<input id="birth" type="date" max="">
 </div>
 
 <input
@@ -103,7 +103,10 @@ Your age will appear here.
 </section>
 
 <div style="text-align:center;margin-top:30px">
-<a class="button secondary" href="index.html#tools">← Back to all tools</a>
+<a href="index.html#tools"
+style="display:inline-block;padding:14px 24px;background:#3568f5;color:#fff;text-decoration:none;border-radius:10px;font-weight:bold;">
+← Back to all tools
+</a>
 </div>
 
 </main>
@@ -137,23 +140,34 @@ function calculateAge() {
     return;
   }
 
-  const birth = new Date(birthValue + 'T00:00:00');
-  const today = new Date();
+  const parts = birthValue.split('-').map(Number);
+  const birth = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+  const now = new Date();
+  const today = new Date(Date.UTC(
+    now.getFullYear(),
+    now.getMonth(),
+    now.getDate()
+  ));
 
-  today.setHours(0, 0, 0, 0);
-
-  if (birth > today) {
+  if (birth.getTime() > today.getTime()) {
     result.textContent = 'Date of birth cannot be in the future.';
     return;
   }
 
-  let years = today.getFullYear() - birth.getFullYear();
-  let months = today.getMonth() - birth.getMonth();
-  let days = today.getDate() - birth.getDate();
+  let years = today.getUTCFullYear() - birth.getUTCFullYear();
+  let months = today.getUTCMonth() - birth.getUTCMonth();
+  let days = today.getUTCDate() - birth.getUTCDate();
 
   if (days < 0) {
     months--;
-    days += new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+
+    const previousMonthDays = new Date(Date.UTC(
+      today.getUTCFullYear(),
+      today.getUTCMonth(),
+      0
+    )).getUTCDate();
+
+    days += previousMonthDays;
   }
 
   if (months < 0) {
@@ -161,9 +175,20 @@ function calculateAge() {
     months += 12;
   }
 
-  result.textContent = 'Your age is ' + years + ' years, ' + months + ' months and ' + days + ' days.';
+  result.textContent =
+    'Your age is ' + years + ' years, ' +
+    months + ' months and ' + days + ' days.';
 }
+
+const birthInput = document.getElementById('birth');
+const today = new Date();
+birthInput.max = [
+  today.getFullYear(),
+  String(today.getMonth() + 1).padStart(2, '0'),
+  String(today.getDate()).padStart(2, '0')
+].join('-');
 </script>
 
 </body>
 </html>
+```
